@@ -1,0 +1,30 @@
+{
+  "width": 1280,
+  "height": 720,
+  "shots": [
+    {
+      "name": "cover",
+      "file": "screenshots/1-cover.jpg",
+      "query": "?shot=cover",
+      "description": "Lap 3/3 in 1st place on a sweeping lantern curve approaching the checkered finish gantry, rival karts ahead and beside player, item box pickup and held item visible."
+    },
+    {
+      "name": "grid",
+      "file": "screenshots/2-grid.jpg",
+      "query": "?shot=grid",
+      "description": "All 8 karts lined up on the 2x4 starting grid beneath the start gantry and glowing countdown lights."
+    },
+    {
+      "name": "drift",
+      "file": "screenshots/3-drift.jpg",
+      "query": "?shot=drift",
+      "description": "Player kart executing a charged drift boost while firing the Magnet Lantern beam toward a rival ahead."
+    },
+    {
+      "name": "finish",
+      "file": "screenshots/4-finish.jpg",
+      "query": "?shot=finish",
+      "description": "Race finish results screen showing 1st place placement, total time, best lap, and full 8-kart standings."
+    }
+  ]
+}
